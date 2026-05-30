@@ -1,0 +1,13 @@
+node_modules/
+
+# 환경변수 (민감 정보 포함)
+.env
+.env.test
+
+# 로그
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

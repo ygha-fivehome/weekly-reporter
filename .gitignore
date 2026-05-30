@@ -1,0 +1,23 @@
+# 의존성
+weekly-report-api/node_modules/
+weekly-report-client/node_modules/
+weekly-report-client/dist/
+
+# 환경변수 (민감 정보)
+weekly-report-api/.env
+weekly-report-api/.env.test
+
+# 빌드 산출물 및 임시 파일
+*.zip
+*.tar.gz
+*.png
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+.idea/
